@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#eee5d9" />
+  <meta name="description" content="A wedding invitation celebrating Santhosh and Sri Devi on 11 February 2027." />
+  <title>Santhosh & Sri Devi — Wedding Invitation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&family=Italianno&display=swap" rel="stylesheet">
+  <style>
+    :root{--paper:#fffaf3;--paper2:#f8eee3;--ink:#78645a;--deep:#72584d;--muted:#a38d7e;--line:#ead8c5;--white:#fffdf9;--gold:#c4a36d;--blush:#f6e6df}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f5e9df;color:var(--ink);font-family:'DM Sans',sans-serif;font-weight:300}
+    button,input,select{font:inherit}a{color:inherit}.page{max-width:760px;margin:0 auto;background:var(--paper);min-height:100vh;overflow:hidden;box-shadow:0 0 60px #6a55451a;position:relative}
+    .grain:before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.16;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.17'/%3E%3C/svg%3E");z-index:0}
+    .content{position:relative;z-index:1}.eyebrow{font-size:.65rem;letter-spacing:.28em;text-transform:uppercase;color:var(--muted)}.serif{font-family:'Cormorant Garamond',serif}.script{font-family:'Italianno',cursive}
+    /* Opening */
+    .opening{min-height:100svh;display:grid;place-items:center;padding:28px 20px;background:radial-gradient(ellipse at 50% 38%,#fffefa 0%,#fff5e9 52%,#f3dfd2 100%);position:relative;text-align:center}
+    .opening:after{content:"";position:absolute;inset:18px;border:1px solid #c9b69f;pointer-events:none}
+    .opening-inner{width:min(100%,430px);position:relative;z-index:2}.opening .eyebrow{margin-bottom:25px}.envelope-wrap{height:260px;display:grid;place-items:center;perspective:1000px;margin:12px 0 20px}
+    .envelope{width:min(82vw,330px);height:205px;position:relative;cursor:pointer;filter:drop-shadow(0 16px 18px #69544725);transform-style:preserve-3d;transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+    .env-back{position:absolute;inset:0;background:#d8c5b2;border-radius:5px}.env-front{position:absolute;inset:0;background:linear-gradient(145deg,#eee2d4,#d7c2ae);clip-path:polygon(0 0,50% 57%,100% 0,100% 100%,0 100%);border-radius:5px;z-index:3}
+    .env-flap{position:absolute;inset:0;background:linear-gradient(145deg,#e9d9c8,#cdb8a3);clip-path:polygon(0 0,100% 0,50% 62%);transform-origin:top;transition:transform 1s ease;z-index:4;backface-visibility:hidden}
+    .letter{position:absolute;left:8%;width:84%;height:88%;bottom:4%;background:#fffaf4;border:1px solid #e5d8c9;display:flex;align-items:center;justify-content:center;flex-direction:column;z-index:2;transition:transform 1s .35s ease,bottom 1s .35s ease}
+    .letter .script{font-size:2.5rem;color:var(--deep)}.letter small{letter-spacing:.22em;font-size:.55rem;margin-top:4px}
+    .seal{position:absolute;z-index:5;left:50%;top:53%;transform:translate(-50%,-50%);width:49px;height:49px;border-radius:50%;background:#8a7467;color:#f9eee2;display:grid;place-items:center;font-family:'Cormorant Garamond',serif;font-size:1.15rem;border:1px solid #bca58e;box-shadow:0 3px 10px #5b463a33;transition:opacity .4s}
+    .open .env-flap{transform:rotateX(180deg);z-index:1}.open .letter{transform:translateY(-92px);bottom:8%}.open .seal{opacity:0}.open .envelope{transform:translateY(12px)}
+    .open-btn{border:1px solid var(--deep);background:transparent;color:var(--deep);padding:13px 25px;letter-spacing:.18em;text-transform:uppercase;font-size:.65rem;cursor:pointer;transition:.25s}.open-btn:hover{background:var(--deep);color:white}.hint{font-size:.7rem;color:#a18d7f;margin-top:14px}
+    .main-invite{display:none;animation:fadeUp 1s ease both}.main-invite.visible{display:block}@keyframes fadeUp{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
+    section{padding:78px clamp(22px,7vw,62px);text-align:center;position:relative}.hero{padding-top:75px;padding-bottom:85px;min-height:610px;display:flex;flex-direction:column;align-items:center;justify-content:center;background:linear-gradient(180deg,#fffaf3,#f9e9df)}
+    .ornament{width:90px;height:1px;background:var(--gold);margin:24px auto;position:relative}.ornament:after{content:"✦";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:var(--paper);padding:0 10px;color:var(--gold);font-size:12px}
+    .hero .small-line{font-size:.7rem;letter-spacing:.26em;text-transform:uppercase}.hero h1{font-family:'Cormorant Garamond',serif;font-weight:400;font-size:clamp(3.6rem,12vw,6.4rem);line-height:.83;margin:20px 0;color:var(--deep)}.amp{font-family:'Italianno',cursive;font-size:3.4rem;color:#a68e7d;display:block;margin:13px 0}.hero .invite-copy{max-width:390px;line-height:1.9;font-size:.83rem;color:#927f72}.date-line{font-family:'Cormorant Garamond',serif;font-size:1.25rem;letter-spacing:.13em;margin-top:30px}
+    .botanical{position:absolute;width:130px;opacity:.8;pointer-events:none}.botanical.left{left:-28px;bottom:30px;transform:rotate(-12deg)}.botanical.right{right:-32px;top:45px;transform:rotate(12deg) scaleX(-1)}
+    h2{font-family:'Cormorant Garamond',serif;font-size:2.25rem;font-weight:500;color:var(--deep);margin:10px 0 15px}.section-kicker{font-size:.62rem;letter-spacing:.27em;text-transform:uppercase;color:var(--muted)}.parents{background:#fff8f0}.parent-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:35px 0 42px}.parent{padding:0 12px}.parent+.parent{border-left:1px solid var(--line)}.parent .mr{font-family:'Cormorant Garamond',serif;font-size:1.15rem}.parent strong{display:block;font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-weight:600;margin:7px 0}.parent p{font-size:.75rem;line-height:1.7;color:#99877a;margin:12px auto 0;max-width:220px}.announce{font-family:'Cormorant Garamond',serif;font-size:1.25rem;line-height:1.6;letter-spacing:.06em;max-width:470px;margin:0 auto 28px}
+    .event{background:#f3e5da}.event-card{max-width:480px;margin:32px auto 0;padding:35px 24px;border:1px solid #cbb9a7;background:#f4ece3;box-shadow:0 14px 35px #6a554511}.event-card .time{font-family:'Cormorant Garamond',serif;font-size:2.7rem;margin:12px 0;color:var(--deep)}.event-card .event-date{font-family:'Cormorant Garamond',serif;font-size:1.15rem;letter-spacing:.08em}.countdown{display:flex;justify-content:center;gap:12px;margin:27px auto 0}.count{min-width:65px;padding:12px 8px;background:#92776a;color:#fffaf4}.count b{display:block;font-family:'Cormorant Garamond',serif;font-size:1.7rem;font-weight:500}.count span{font-size:.55rem;letter-spacing:.12em;text-transform:uppercase;color:#e7d9cb}
+    .calendar{margin:28px auto 0;max-width:420px;background:#92776a;color:#fffaf4;padding:23px 20px 27px;border-radius:12px}.calendar-title{font-family:'Italianno',cursive;font-size:2rem;margin-bottom:13px}.cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:7px;font-family:'Cormorant Garamond',serif}.cal-grid span{padding:7px 0;font-size:1rem}.cal-grid .weekday{font-size:.8rem;color:#d7c6b8;border-bottom:1px solid #b9a597}.cal-grid .chosen{background:#f7eee5;color:#6c594f;border-radius:50%;font-weight:700}
+    .venue{background:#fff8f0}.venue-card{max-width:480px;margin:28px auto 0;padding:28px 20px;border:1px solid var(--line);background:#fffaf4}.venue-card p{font-size:.82rem;line-height:1.8}.map-btn{display:inline-block;margin-top:13px;padding:13px 22px;background:var(--deep);color:#fff8ef;text-decoration:none;font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;transition:.25s}.map-btn:hover{background:#927b6d;transform:translateY(-2px)}
+    .footer{padding:38px 20px;text-align:center;background:#f7eae0}.footer .script{font-size:2.5rem;color:var(--deep)}.footer p{font-size:.6rem;letter-spacing:.16em;text-transform:uppercase;color:#9c887a}
+    .heart{position:fixed;bottom:-30px;z-index:20;pointer-events:none;color:#b58e8b;animation:floatHeart linear forwards;text-shadow:0 2px 8px #9c777744}@keyframes floatHeart{0%{transform:translateY(0) rotate(0) scale(.6);opacity:0}15%{opacity:.75}100%{transform:translateY(-110vh) rotate(35deg) scale(1.25);opacity:0}}
+    .reveal{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}.reveal.show{opacity:1;transform:none}
+    @media(max-width:520px){section{padding:65px 22px}.hero{min-height:560px}.parent-grid{gap:12px}.parent{padding:0 5px}.parent p{font-size:.68rem}.parent strong{font-size:1.25rem}.countdown{gap:7px}.count{min-width:58px;padding:10px 5px}.count b{font-size:1.45rem}.calendar{padding:18px 12px 22px}.cal-grid{gap:3px}.cal-grid span{font-size:.92rem}.botanical{width:100px}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+    /* Brighter editorial palette + refined motion */
+    .language-switch{position:absolute;z-index:10;top:28px;right:30px;display:flex;align-items:center;gap:3px;padding:4px;border:1px solid #d8c2aa;border-radius:30px;background:#fffaf0d9;backdrop-filter:blur(10px);box-shadow:0 5px 18px #795e4514}
+    .language-switch button{border:0;background:transparent;color:#92796a;padding:7px 11px;border-radius:22px;font-size:.65rem;letter-spacing:.08em;cursor:pointer;transition:all .3s}
+    .language-switch button.active{background:#92776a;color:#fffaf4;box-shadow:0 3px 9px #72584d30}
+    .opening:before{content:"✦  ·  ✧      ✦";position:absolute;top:12%;left:0;width:100%;color:#c4a36d;font-size:1rem;letter-spacing:2rem;opacity:.6;animation:twinkle 4s ease-in-out infinite}
+    .botanical{transform-origin:50% 90%;animation:botanicalSway 7s ease-in-out infinite}.botanical.right{animation-delay:-3.5s}
+    @keyframes botanicalSway{0%,100%{rotate:-1deg}50%{rotate:2deg}}
+    .ornament{box-shadow:0 0 12px #c4a36d44}
+    .env-flap{filter:drop-shadow(0 4px 3px #8d705022)}.envelope:hover{transform:translateY(-5px) rotate(-.5deg)}
+    .seal{background:radial-gradient(circle at 35% 30%,#c69c83,#8b6b5e 72%);box-shadow:0 4px 14px #5b463a40, inset 0 0 0 2px #e5cdb3}
+    .open-btn,.map-btn,.open-btn:hover,.map-btn:hover{transform:translateY(-3px);box-shadow:0 12px 24px #80695b30}
+    .count{background:linear-gradient(145deg,#a78a78,#846b60);border:1px solid #c7aa91;box-shadow:0 5px 15px #71594b20;border-radius:5px}
+    .event-card,.venue-card,.event-card:hover,.venue-card:hover{transform:translateY(-4px);box-shadow:0 18px 38px #6a554522}
+    .heart{color:#c58f91}.sparkle{position:fixed;z-index:18;pointer-events:none;color:#c5a36d;animation:sparkleDrift 2.8s ease-out forwards;text-shadow:0 0 10px #d7b987}
+    @keyframes sparkleDrift{0%{opacity:0;transform:translateY(12px) scale(.3) rotate(0)}25%{opacity:.9}100%{opacity:0;transform:translateY(-70px) scale(1.3) rotate(90deg)}}
+    
+    @keyframes twinkle{0%,100%{opacity:.3;transform:translateY(0)}50%{opacity:.85;transform:translateY(-5px)}}
+    @media(max-width:520px){.language-switch{top:24px;right:26px}.opening .eyebrow{padding-top:36px}}
+
+    /* Version 3: brighter colours, stronger contrast and unmistakable map CTA */
+    :root{--paper:#fffefa;--paper2:#fff3e8;--ink:#49372f;--deep:#51372d;--muted:#70594c;--line:#e8cda9;--white:#ffffff;--gold:#bd8735;--blush:#ffe8e4}
+    body{background:#fff0e5;color:#49372f}
+    .page{background:#fffefa}
+    .opening{background:radial-gradient(ellipse at 50% 34%,#ffffff 0%,#fff9e9 48%,#ffe5dc 100%)}
+    .opening:after{border:2px solid #e6c58e}
+    .opening .eyebrow,.eyebrow,.section-kicker{color:#755b49}
+    .hero{background:linear-gradient(180deg,#fffefa 0%,#fff0e8 100%)}
+    .hero h1,h2,.parent strong,.event-card .time{color:#51372d}
+    .hero .invite-copy,.parent p,
+    .parents{background:#fff9ed}
+    .event{background:#ffeadf}
+    .event-card{background:#fffdf8;border:1px solid #e7c99e;box-shadow:0 12px 32px #8b60401c;border-radius:18px}
+    .count{background:linear-gradient(145deg,#a85f48,#754637);border:1px solid #d8a27a;color:#fff;border-radius:9px}
+    .count span{color:#fff1e6}
+    .calendar{background:linear-gradient(145deg,#875849,#593b32);box-shadow:0 12px 28px #593b3226;border:1px solid #c99a71}
+    .cal-grid .weekday{color:#ffe3ca;border-bottom:1px solid #d7ae8e}
+    .cal-grid .chosen{background:#ffe3a8;color:#51372d;box-shadow:0 0 0 3px #fff4df55}
+    .venue{background:#fffdf6}
+    .venue-card{background:#fff4e9;border:1px solid #e7c18d;border-radius:18px;box-shadow:0 12px 28px #815d3c17}
+    .venue-card p{color:#513f35}
+    
+    
+    
+    .rsvp p,
+    .footer{background:#fff4e8}
+    .footer p{color:#624a3d}
+    .language-switch{background:#ffffffed;border:2px solid #d9ae70;box-shadow:0 6px 20px #63452b24}
+    .language-switch button{color:#51372d;font-weight:700}
+    .language-switch button.active{background:#70483c;color:#fff;}
+    .open-btn{background:#70483c;color:#fff;border:2px solid #70483c;border-radius:999px;font-weight:700;min-height:48px}
+    .open-btn:hover{background:#51372d;color:#fff}
+    .map-actions{display:grid;grid-template-columns:1fr;gap:12px;max-width:420px;margin:22px auto 0}
+    .map-btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:58px;padding:16px 20px;background:linear-gradient(135deg,#b96a43,#82452f);color:#fff!important;border:2px solid #f0c18c;border-radius:12px;font-size:.82rem;font-weight:700;letter-spacing:.09em;text-align:center;text-decoration:none;box-shadow:0 8px 22px #75402f35}
+    .map-btn:hover,.map-btn:focus-visible{background:linear-gradient(135deg,#8f4b35,#59352b);transform:translateY(-3px);outline:3px solid #f0c18c;outline-offset:3px}
+    .map-btn .map-icon{font-size:1.25rem;line-height:1}
+    .map-helper{font-size:.72rem!important;color:#665044!important;margin:12px auto 0!important}
+    @media(max-width:520px){.map-btn{min-height:60px;font-size:.78rem;padding:15px 12px}.map-actions{width:100%}.event-card{padding:28px 15px}}
+  </style>
+</head>
+<body>
+  <main class="page grain">
+    <div class="content">
+      <div class="language-switch" role="group" aria-label="Choose language"><button type="button" class="active" data-lang="en">EN</button><button type="button" data-lang="ta">தமிழ்</button></div>
+      <section class="opening" id="opening">
+        <div class="opening-inner">
+          <div class="eyebrow">A little note of love · 2027</div>
+          <div class="envelope-wrap">
+            <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Open wedding invitation">
+              <div class="env-back"></div>
+              <div class="letter"><span class="eyebrow">You are invited</span><span class="script">Santhosh & Sri Devi</span><small>11 · 02 · 2027</small></div>
+              <div class="env-front"></div><div class="env-flap"></div><div class="seal">S ♥ S</div>
+            </div>
+          </div>
+          <button class="open-btn" id="openBtn">Open invitation</button>
+          <div class="hint">Tap the envelope to unfold our invitation</div>
+        </div>
+      </section>
+
+      <div class="main-invite" id="mainInvite">
+        <section class="hero">
+          <svg class="botanical left" viewBox="0 0 140 260" fill="none" aria-hidden="true"><path d="M18 250C45 190 55 128 96 20" stroke="#9c9876" stroke-width="1.5"/><path d="M50 170C10 158 3 128 9 105C37 112 57 135 50 170Z" fill="#c9c4a5" fill-opacity=".35" stroke="#a7a17d"/><path d="M70 122C39 105 39 77 51 57C75 75 84 98 70 122Z" fill="#c9c4a5" fill-opacity=".35" stroke="#a7a17d"/><path d="M88 75C66 50 77 25 96 12C110 37 108 58 88 75Z" fill="#c9c4a5" fill-opacity=".35" stroke="#a7a17d"/></svg>
+          <svg class="botanical right" viewBox="0 0 140 260" fill="none" aria-hidden="true"><path d="M18 250C45 190 55 128 96 20" stroke="#9c9876" stroke-width="1.5"/><path d="M50 170C10 158 3 128 9 105C37 112 57 135 50 170Z" fill="#c9c4a5" fill-opacity=".35" stroke="#a7a17d"/><path d="M70 122C39 105 39 77 51 57C75 75 84 98 70 122Z" fill="#c9c4a5" fill-opacity=".35" stroke="#a7a17d"/><path d="M88 75C66 50 77 25 96 12C110 37 108 58 88 75Z" fill="#c9c4a5" fill-opacity=".35" stroke="#a7a17d"/></svg>
+          <div class="section-kicker">Together with our families</div><div class="ornament"></div>
+          <p class="small-line">Joyfully invite you to celebrate the wedding of</p>
+          <h1>Santhosh</h1><span class="amp">&</span><h1>Sri Devi</h1>
+          <div class="ornament"></div><p class="invite-copy">Two hearts, one beautiful beginning. Your presence and blessings will make our special day even more meaningful.</p>
+          <div class="date-line">THURSDAY · 11 FEBRUARY · 2027</div>
+        </section>
+
+        <section class="parents reveal">
+          <div class="section-kicker">With the blessings of our parents</div><h2>Our Families</h2>
+          <div class="parent-grid">
+            <div class="parent"><span class="mr">Mr. & Mrs.</span><strong>Senthil<br>Nirmala</strong><p>Iyyapan Nagar Phase 1,<br>Thimmarajampettai Post,<br>Walajabad Taluk,<br>Kanchipuram District</p></div>
+            <div class="parent"><span class="mr">Mr. & Mrs.</span><strong>Arumugam<br>Anjali</strong><p>Trichy High Road,<br>Near Thuvarangkuruchi Village,<br>Tiruchirappalli District</p></div>
+          </div>
+          <p class="announce">WE JOYFULLY ANNOUNCE<br>THE WEDDING OF OUR CHILDREN</p>
+          <div class="eyebrow">First Son</div><div class="script" style="font-size:2.4rem;color:var(--deep)">Santhosh</div>
+          <div class="script" style="font-size:2.7rem;color:#a58e7e;margin:4px 0">&</div>
+          <div class="script" style="font-size:2.4rem;color:var(--deep)">Sri Devi</div><div class="eyebrow" style="margin-top:8px">Second Daughter</div>
+        </section>
+
+        <section class="event reveal">
+          <div class="section-kicker">Save the date</div><h2>Reception</h2><p style="font-family:'Cormorant Garamond',serif;font-size:1.2rem">We would be delighted to celebrate with you</p>
+          <div class="event-card"><div class="eyebrow">The reception will take place at</div><div class="time">06:30</div><div class="event-date">THURSDAY &nbsp; | &nbsp; 11 &nbsp; | &nbsp; FEBRUARY</div><div class="event-date" style="margin-top:9px">2027</div>
+            <div class="eyebrow" style="margin-top:32px">Counting down to our day</div><div class="countdown" id="countdown"><div class="count"><b>--</b><span>Days</span></div><div class="count"><b>--</b><span>Hours</span></div><div class="count"><b>--</b><span>Minutes</span></div><div class="count"><b>--</b><span>Seconds</span></div></div>
+            <div class="calendar"><div class="calendar-title">February 2027</div><div class="cal-grid" id="calendarGrid"></div></div>
+            <div class="map-actions">
+              <a class="map-btn" href="https://share.google/x0sTfGjDBOyQEZnk0" target="_blank" rel="noopener"><span class="map-icon" aria-hidden="true">📍</span><span>OPEN LOCATION IN GOOGLE MAPS</span><span aria-hidden="true">↗</span></a>
+            </div>
+            <p class="map-helper">Tap to view the mandapam location and start your route in Google Maps.</p>
+          </div>
+        </section>
+
+        <section class="venue reveal">
+          <div class="section-kicker">Find your way</div><h2>Join Us</h2><p>We look forward to welcoming you and celebrating this beautiful beginning together.</p>
+          <div class="venue-card"><div class="script" style="font-size:2rem">The celebration awaits</div><p>Tap the button below to open the mandapam location in Google Maps. From there, choose Directions to plan your journey.</p><div class="map-actions"><a class="map-btn" href="https://share.google/x0sTfGjDBOyQEZnk0" target="_blank" rel="noopener"><span class="map-icon" aria-hidden="true">🧭</span><span>GET DIRECTIONS / VIEW LOCATION</span><span aria-hidden="true">↗</span></a></div></div>
+        </section>
+        <footer class="footer"><div class="script">With love, Santhosh & Sri Devi</div><p>11 · 02 · 2027 &nbsp; | &nbsp; A new chapter begins</p></footer>
+      </div>
+    </div>
+  </main>
+  <script>
+    const opening=document.getElementById('opening'), envelope=document.getElementById('envelope'), openBtn=document.getElementById('openBtn'), invite=document.getElementById('mainInvite');
+    let opened=false;
+    function openInvite(){if(opened)return;opened=true;opening.classList.add('open');openBtn.textContent='Your invitation is opening…';setTimeout(()=>{invite.classList.add('visible');invite.scrollIntoView({behavior:'smooth',block:'start'});startHearts();},1100)}
+    envelope.addEventListener('click',openInvite);envelope.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openInvite()}});openBtn.addEventListener('click',openInvite);
+    function startHearts(){for(let i=0;i<15;i++)setTimeout(createHeart,i*240);setInterval(createHeart,1700)}
+    function createHeart(){if(!opened)return;const h=document.createElement('span');h.className='heart';h.textContent=Math.random()>.5?'♡':'♥';h.style.left=Math.random()*100+'vw';h.style.fontSize=(12+Math.random()*15)+'px';h.style.animationDuration=(7+Math.random()*5)+'s';document.body.appendChild(h);setTimeout(()=>h.remove(),12500)}
+    const target=new Date('2027-02-11T18:30:00+05:30');
+    function updateCountdown(){let diff=target-Date.now();if(diff<0)diff=0;const vals=[Math.floor(diff/86400000),Math.floor(diff/3600000)%24,Math.floor(diff/60000)%60,Math.floor(diff/1000)%60];const labels=['Days','Hours','Minutes','Seconds'];document.getElementById('countdown').innerHTML=vals.map((v,i)=>`<div class="count"><b>${String(v).padStart(2,'0')}</b><span>${labels[i]}</span></div>`).join('')}
+    updateCountdown();setInterval(updateCountdown,1000);
+    const grid=document.getElementById('calendarGrid');['Mo','Tu','We','Th','Fr','Sa','Su'].forEach(d=>{const s=document.createElement('span');s.className='weekday';s.textContent=d;grid.appendChild(s)});for(let day=1;day<=28;day++){const s=document.createElement('span');s.textContent=day;if(day===11)s.className='chosen';grid.appendChild(s)}
+    const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');observer.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+
+    // English / Tamil language switch. Original English content remains the default.
+    const translations={
+      'A little note of love · 2027':'அன்பின் அழைப்பிதழ் · 2027','You are invited':'உங்களை அன்புடன் அழைக்கிறோம்','Open invitation':'அழைப்பிதழைத் திறக்கவும்','Your invitation is opening…':'அழைப்பிதழ் திறக்கப்படுகிறது…','Tap the envelope to unfold our invitation':'அழைப்பிதழைத் திறக்க உறையைத் தொடவும்',
+      'Together with our families':'எங்கள் குடும்பத்தினருடன்','Joyfully invite you to celebrate the wedding of':'எங்கள் திருமண விழாவில் கலந்து சிறப்பிக்க அன்புடன் அழைக்கிறோம்','Two hearts, one beautiful beginning. Your presence and blessings will make our special day even more meaningful.':'இரு இதயங்கள் இணையும் அழகான தொடக்கம். உங்கள் வருகையும் வாழ்த்துகளும் எங்கள் நாளை மேலும் சிறப்பாக்கும்.','THURSDAY · 11 FEBRUARY · 2027':'வியாழக்கிழமை · 11 பிப்ரவரி · 2027',
+      'With the blessings of our parents':'பெற்றோரின் ஆசீர்வாதத்துடன்','Our Families':'எங்கள் குடும்பத்தினர்','WE JOYFULLY ANNOUNCE':'மகிழ்ச்சியுடன் அறிவிக்கிறோம்','THE WEDDING OF OUR CHILDREN':'எங்கள் பிள்ளைகளின் திருமணத்தை','First Son':'மூத்த மகன்','Second Daughter':'இரண்டாவது மகள்',
+      'Save the date':'தேதியைக் குறித்துக்கொள்ளுங்கள்','Reception':'வரவேற்பு','We would be delighted to celebrate with you':'உங்களுடன் இந்நாளைக் கொண்டாடுவதில் மகிழ்ச்சி அடைவோம்','The reception will take place at':'வரவேற்பு நடைபெறும் நேரம்','Counting down to our day':'எங்கள் திருமணத்திற்கான நேரக் கணக்கு','February 2027':'பிப்ரவரி 2027','OPEN LOCATION IN GOOGLE MAPS':'கூகுள் மேப்ஸில் இடத்தைத் திறக்கவும்',
+      'Find your way':'வழியைக் கண்டறியுங்கள்','Join Us':'எங்களுடன் இணையுங்கள்','We look forward to welcoming you and celebrating this beautiful beginning together.':'உங்களை வரவேற்று இந்த அழகான தொடக்கத்தைக் கொண்டாட ஆவலுடன் காத்திருக்கிறோம்.','The celebration awaits':'கொண்டாட்டம் காத்திருக்கிறது','Tap below to open the mandapam location in Google Maps and plan your journey.':'மண்டபத்தின் இடத்தைக் காணவும் வழியைத் திட்டமிடவும் கீழே தொடவும்.','GET DIRECTIONS / VIEW LOCATION':'வழியைப் பெற / இடத்தைப் பார்க்க','With love, Santhosh & Sri Devi':'அன்புடன், சந்தோஷ் & ஸ்ரீதேவி','A new chapter begins':'புதிய அத்தியாயம் தொடங்குகிறது'
+    };
+    let currentLang='en';
+    function setLanguage(lang){currentLang=lang;document.documentElement.lang=lang==='ta'?'ta':'en';document.querySelectorAll('.language-switch button').forEach(b=>b.classList.toggle('active',b.dataset.lang===lang));
+      const walker=document.createTreeWalker(document.querySelector('.page'),NodeFilter.SHOW_TEXT);let node;while(node=walker.nextNode()){if(!node.parentElement.closest('.language-switch,.lightbox,script,style')){const original=node.nodeValue.trim();if(!node._originalText)node._originalText=node.nodeValue;const base=node._originalText.trim();if(translations[base])node.nodeValue=node._originalText.replace(base,lang==='ta'?translations[base]:base);}}
+      document.querySelector('.open-btn').textContent=lang==='ta'?(opened?'அழைப்பிதழ் திறக்கப்படுகிறது…':'அழைப்பிதழைத் திறக்கவும்'):'Open invitation';
+      document.querySelector('.hint').textContent=lang==='ta'?'அழைப்பிதழைத் திறக்க உறையைத் தொடவும்':'Tap the envelope to unfold our invitation';
+      document.getElementById('calendarGrid').querySelectorAll('.weekday').forEach((el,i)=>el.textContent=(lang==='ta'?['தி','செ','பு','வி','வெ','ச','ஞா']:['Mo','Tu','We','Th','Fr','Sa','Su'])[i]);
+      document.querySelector('.calendar-title').textContent=lang==='ta'?'பிப்ரவரி 2027':'February 2027';
+      document.getElementById('countdown').querySelectorAll('.count span').forEach((el,i)=>el.textContent=(lang==='ta'?['நாட்கள்','மணி','நிமிடம்','விநாடி']:['Days','Hours','Minutes','Seconds'])[i]);
+    }
+    document.querySelectorAll('.language-switch button').forEach(b=>b.addEventListener('click',()=>setLanguage(b.dataset.lang)));
+    // Gentle sparkle particles around the invitation after opening.
+    function createSparkle(){if(!opened)return;const s=document.createElement('span');s.className='sparkle';s.textContent=Math.random()>.5?'✦':'✧';s.style.left=(8+Math.random()*84)+'vw';s.style.top=(20+Math.random()*65)+'vh';s.style.fontSize=(10+Math.random()*12)+'px';document.body.appendChild(s);setTimeout(()=>s.remove(),3000)}
+    const originalStartHearts=startHearts;
+    startHearts=function(){originalStartHearts();for(let i=0;i<12;i++)setTimeout(createSparkle,i*180);setInterval(createSparkle,1100)};
+
+  </script>
+</body>
+</html>
